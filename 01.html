@@ -1,0 +1,15 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeNumeros = [1, 4, 6, 8, 898, 7, 43, 2980, 3500, 10];
+    let pares = [];
+
+    for (let numero of listaDeNumeros) {
+        if (numero % 2 === 0) {
+            pares.push(numero);
+        }
+    }
+
+    pares.sort((a, b) => a - b);
+
+    document.write("Números pares em ordem crescente: " + pares.join(", "));
+</script>

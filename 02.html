@@ -1,0 +1,19 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeNomes = ["João", "Maria", "José", "Amanda", "Beatriz", "Júlio", "Olívia"];
+    let masculinos = [];
+    let femininos = [];
+
+    for (let nome of listaDeNomes) {
+        let genero = prompt(`O nome "${nome}" é Masculino (M) ou Feminino (F)?`).toUpperCase().trim();
+
+        if (genero === "M") {
+            masculinos.push(nome);
+        } else if (genero === "F") {
+            femininos.push(nome);
+        }
+    }
+
+    document.write("<h3>Lista de Masculinos:</h3>" + masculinos.join(", ") + "<br>");
+    document.write("<h3>Lista de Femininos:</h3>" + femininos.join(", "));
+</script>

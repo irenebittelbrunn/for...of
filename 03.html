@@ -1,0 +1,22 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeNumeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    let pares = [];
+    let impares = [];
+
+    for (let numero of listaDeNumeros) {
+        if (numero % 2 === 0) {
+            pares.push(numero);
+        } else {
+            impares.push(numero);
+        }
+    }
+
+    pares.sort((a, b) => a - b);
+    impares.sort((a, b) => a - b);
+
+    document.write("Pares Crescente: " + pares + "<br>");
+    document.write("Pares Decrescente: " + pares.slice().reverse() + "<br>");
+    document.write("Ímpares Crescente: " + impares + "<br>");
+    document.write("Ímpares Decrescente: " + impares.slice().reverse() + "<br>");
+</script>

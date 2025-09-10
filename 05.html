@@ -1,0 +1,19 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeNomes = ["Amanda", "Eduardo", "Fabio", "Evelin", "César", "ivo", "Eva", "Otavio", "Inez", "Osmar", "Ulisses"];
+    let vogais = ["A", "E", "I", "O", "U"];
+    let nomesComVogal = [];
+
+    for (let nome of listaDeNomes) {
+        if (vogais.includes(nome[0].toUpperCase())) {
+            nomesComVogal.push(nome);
+        }
+    }
+
+    nomesComVogal.sort();
+
+    document.write("Nomes que começam com vogal em ordem alfabética:<br>");
+    for (let nome of nomesComVogal) {
+        document.write(nome + "<br>");
+    }
+</script>

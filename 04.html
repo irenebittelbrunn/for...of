@@ -1,0 +1,15 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeItens = [1, "João", "Eduardo", "Joice", 3, 5, 6, 8, "Maria", 5.6, 10];
+    let pares = [];
+
+    for (let item of listaDeItens) {
+        if (typeof item === "number" && item % 2 === 0) {
+            pares.push(item);
+        }
+    }
+
+    document.write("Números pares: " + pares + "<br>");
+    document.write("Quantidade de pares: " + pares.length + "<br>");
+    document.write("Quantidade de elementos da lista original: " + listaDeItens.length);
+</script>

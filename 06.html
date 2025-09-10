@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeNomes = ["João Pedro", "Gabriel José", "Ulisses Joao", "Pedro Henrique", "João da Silva", "João Henrique", "Alisson João"];
+    let nomesComJoao = [];
+
+    for (let nome of listaDeNomes) {
+        let nomeMinusculo = nome.toLowerCase();
+        if (nomeMinusculo.includes("joão") || nomeMinusculo.includes("joao")) {
+            nomesComJoao.push(nome);
+        }
+    }
+
+    document.write("Nomes que contêm João:<br>");
+    for (let nome of nomesComJoao) {
+        document.write(nome + "<br>");
+    }
+</script>
